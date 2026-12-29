@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 154" width="1120" height="154" role="img" aria-labelledby="title desc">
+<title id="title">Move queue</title>
+<desc id="desc">R, U, F, undo, undo, redo, L, redo.</desc>
+<defs>
+<clipPath id="frame"><rect width="1120" height="154" rx="16"/></clipPath>
+<linearGradient id="bg" x2="1" y2="0"><stop offset="0" stop-color="#052a34"/><stop offset="0.5" stop-color="#081023"/><stop offset="1" stop-color="#090b1a"/></linearGradient>
+<radialGradient id="shine"><stop offset="0" stop-color="#69f5e0"/><stop offset=".26" stop-color="#69f5e0" stop-opacity=".4"/><stop offset=".58" stop-color="#69f5e0" stop-opacity=".1"/><stop offset="1" stop-color="#69f5e0" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+@keyframes glow{from{opacity:.43}to{opacity:1}}.lit{animation:glow 1.7s ease-in-out infinite alternate}
+}
+</style>
+<g clip-path="url(#frame)">
+<rect x="0" y="0" width="1120" height="154" fill="url(#bg)"/><rect x="0" y="14" width="6" height="126" fill="#69f5e0"/><text x="34" y="58" text-anchor="start" font-family="monospace" font-size="29" font-weight="600" letter-spacing="1" fill="#69f5e0">02 / 03</text><text x="34" y="112" text-anchor="start" font-family="sans-serif" font-size="38" font-weight="700" letter-spacing="-1" fill="#f2f8ff">Move queue</text><path fill="none" d="M300 25V129" stroke="#436285" stroke-width="1"/><rect x="330" y="38" width="82" height="78" fill="#154256" rx="12" stroke="#56dfda"/><text x="371" y="94" text-anchor="middle" font-family="monospace" font-size="46" font-weight="600" letter-spacing="0" fill="#69f5e0">R</text><rect x="427" y="38" width="82" height="78" fill="#154256" rx="12" stroke="#56dfda"/><text x="468" y="94" text-anchor="middle" font-family="monospace" font-size="46" font-weight="600" letter-spacing="0" fill="#69f5e0">U</text><rect x="524" y="38" width="82" height="78" fill="#154256" rx="12" stroke="#56dfda"/><text x="565" y="94" text-anchor="middle" font-family="monospace" font-size="46" font-weight="600" letter-spacing="0" fill="#69f5e0">F</text><rect x="621" y="38" width="82" height="78" fill="#131e37" rx="12" stroke="#546281"/><g transform="translate(660 81) scale(1 1)"><path fill="none" d="M18 15H28Q32 -8 9 -8H-16" stroke="#e8eeff" stroke-width="5" stroke-linecap="round"/><path fill="#e8eeff" d="M-23 -8L-5 -23V7Z"/></g><rect x="718" y="38" width="82" height="78" fill="#131e37" rx="12" stroke="#546281"/><g transform="translate(757 81) scale(1 1)"><path fill="none" d="M18 15H28Q32 -8 9 -8H-16" stroke="#e8eeff" stroke-width="5" stroke-linecap="round"/><path fill="#e8eeff" d="M-23 -8L-5 -23V7Z"/></g><rect x="815" y="38" width="82" height="78" fill="#131e37" rx="12" stroke="#546281"/><g transform="translate(854 81) scale(-1 1)"><path fill="none" d="M18 15H28Q32 -8 9 -8H-16" stroke="#e8eeff" stroke-width="5" stroke-linecap="round"/><path fill="#e8eeff" d="M-23 -8L-5 -23V7Z"/></g><rect x="912" y="38" width="82" height="78" fill="#154256" rx="12" stroke="#56dfda"/><text x="953" y="94" text-anchor="middle" font-family="monospace" font-size="46" font-weight="600" letter-spacing="0" fill="#69f5e0">L</text><rect x="1009" y="38" width="82" height="78" fill="#131e37" rx="12" stroke="#546281"/><g transform="translate(1048 81) scale(-1 1)"><path fill="none" d="M18 15H28Q32 -8 9 -8H-16" stroke="#e8eeff" stroke-width="5" stroke-linecap="round"/><path fill="#e8eeff" d="M-23 -8L-5 -23V7Z"/></g>
+</g>
+</svg>
